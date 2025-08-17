@@ -8,21 +8,8 @@ Create a **console-based quiz** using Java collections, loops, and control flow.
 - Accepts user input and checks answers  
 - Tracks and displays final score  
 
-## ▶️ How to Run
+Check out the Screenshot for Output...!!!
 
-javac QuizApp.java
-java QuizApp
-🎯 Welcome to the Quiz!
------------------------
 
-Q1:
-What is the capital of France?
-1) Berlin
-2) Madrid
-3) Paris
-4) Rome
-Your answer: 3
-✅ Correct!
 
---- Quiz Finished ---
-Your Score: 1/1
+
